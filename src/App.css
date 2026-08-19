@@ -1,0 +1,146 @@
+.app {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.hero {
+  min-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 16px;
+}
+
+.hero h1 {
+  font-size: 56px;
+  margin: 0;
+}
+
+.tagline {
+  font-size: 20px;
+  color: var(--accent);
+  font-weight: 500;
+  margin: 0;
+}
+
+.summary {
+  font-size: 16px;
+  max-width: 500px;
+  line-height: 1.6;
+  margin: 0;
+}
+.about {
+  padding: 80px 0;
+  border-top: 1px solid var(--surface);
+}
+
+.about h2 {
+  font-size: 32px;
+  margin-bottom: 24px;
+}
+
+.about p {
+  font-size: 16px;
+  line-height: 1.7;
+  margin-bottom: 16px;
+  text-align: left;
+}
+.projects {
+  padding: 80px 0;
+  border-top: 1px solid var(--surface);
+  text-align: left;
+}
+
+.projects h2 {
+  font-size: 32px;
+  margin-bottom: 32px;
+  text-align: left;
+}
+
+.project-card {
+  background: var(--surface);
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 20px;
+}
+
+.project-card h3 {
+  font-size: 20px;
+  margin-bottom: 12px;
+  color: var(--text-heading);
+}
+
+.project-card p {
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+
+.tech-tags {
+  color: var(--accent);
+  font-size: 14px !important;
+  margin-bottom: 0 !important;
+}
+.skills {
+  padding: 80px 0;
+  border-top: 1px solid var(--surface);
+  text-align: left;
+}
+
+.skills h2 {
+  font-size: 32px;
+  margin-bottom: 32px;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+}
+
+.skill-group h3 {
+  font-size: 18px;
+  margin-bottom: 16px;
+  color: var(--accent);
+}
+
+.skill-group ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.skill-group li {
+  font-size: 15px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--surface);
+}
+
+@media (max-width: 600px) {
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.contact-links {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.contact-links a {
+  font-size: 16px;
+  font-weight: 500;
+  padding: 10px 20px;
+  border: 1px solid var(--accent);
+  border-radius: 8px;
+  transition: background 0.2s;
+}
+
+.contact-links a:hover {
+  background: var(--accent);
+  color: var(--bg);
+}

@@ -1,0 +1,29 @@
+:root {
+  --bg: #0F172A;
+  --surface: #1E293B;
+  --text-heading: #F1F5F9;
+  --text-body: #94A3B8;
+  --accent: #3B82F6;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text-body);
+  font-family: 'Inter', sans-serif;
+}
+
+h1, h2, h3 {
+  font-family: 'Space Grotesk', sans-serif;
+  color: var(--text-heading);
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
