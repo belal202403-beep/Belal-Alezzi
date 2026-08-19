@@ -5,7 +5,7 @@
 }
 
 .hero {
-  min-height: 90vh;
+  padding: 60px 0 40px;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -13,6 +13,7 @@
   text-align: center;
   gap: 16px;
 }
+
 
 .hero h1 {
   font-size: 56px;
@@ -32,6 +33,7 @@
   line-height: 1.6;
   margin: 0;
 }
+
 .about {
   padding: 80px 0;
   border-top: 1px solid var(--surface);
@@ -48,6 +50,18 @@
   margin-bottom: 16px;
   text-align: left;
 }
+
+.research {
+  padding: 80px 0;
+  border-top: 1px solid var(--surface);
+  text-align: left;
+}
+
+.research h2 {
+  font-size: 32px;
+  margin-bottom: 32px;
+}
+
 .projects {
   padding: 80px 0;
   border-top: 1px solid var(--surface);
@@ -79,11 +93,17 @@
   margin-bottom: 12px;
 }
 
+.project-card strong {
+  color: var(--accent);
+  font-weight: 600;
+}
+
 .tech-tags {
   color: var(--accent);
   font-size: 14px !important;
   margin-bottom: 0 !important;
 }
+
 .skills {
   padding: 80px 0;
   border-top: 1px solid var(--surface);
@@ -119,11 +139,107 @@
   border-bottom: 1px solid var(--surface);
 }
 
-@media (max-width: 600px) {
-  .skills-grid {
-    grid-template-columns: 1fr;
-  }
+.education {
+  padding: 80px 0;
+  border-top: 1px solid var(--surface);
+  text-align: left;
 }
+
+.education h2 {
+  font-size: 32px;
+  margin-bottom: 32px;
+}
+
+.timeline-item {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 32px;
+  padding-bottom: 32px;
+  border-bottom: 1px solid var(--surface);
+}
+
+.timeline-item:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.timeline-year {
+  flex-shrink: 0;
+  width: 120px;
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.timeline-content h3 {
+  font-size: 18px;
+  margin-bottom: 4px;
+}
+
+.timeline-content p {
+  font-size: 15px;
+  margin-bottom: 4px;
+}
+
+.timeline-detail {
+  color: var(--text-body);
+  font-size: 14px !important;
+}
+
+.languages {
+  padding: 80px 0;
+  border-top: 1px solid var(--surface);
+  text-align: left;
+}
+
+.languages h2 {
+  font-size: 32px;
+  margin-bottom: 32px;
+}
+
+.languages-grid {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.language-item {
+  background: var(--surface);
+  border-radius: 8px;
+  padding: 16px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 140px;
+}
+
+.language-name {
+  font-weight: 600;
+  color: var(--text-heading);
+}
+
+.language-level {
+  font-size: 14px;
+  color: var(--accent);
+}
+
+.contact {
+  padding: 80px 0 60px;
+  border-top: 1px solid var(--surface);
+  text-align: center;
+}
+
+.contact h2 {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.contact p {
+  font-size: 16px;
+  margin-bottom: 32px;
+}
+
 .contact-links {
   display: flex;
   justify-content: center;
@@ -143,4 +259,23 @@
 .contact-links a:hover {
   background: var(--accent);
   color: var(--bg);
+}
+
+.wechat-id {
+  margin-top: 20px !important;
+  font-size: 14px !important;
+  color: var(--text-body);
+}
+
+@media (max-width: 600px) {
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+  .timeline-item {
+    flex-direction: column;
+    gap: 8px;
+  }
+  .timeline-year {
+    width: auto;
+  }
 }
